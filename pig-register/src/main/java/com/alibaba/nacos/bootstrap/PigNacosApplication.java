@@ -23,8 +23,6 @@ import static org.springframework.core.io.ResourceLoader.CLASSPATH_URL_PREFIX;
  * 555
  *
  *666
- *
- * 77777
  */
 public class PigNacosApplication {
 
